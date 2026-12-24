@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --color-ea-page: #f6f4f0;
+  --color-ea-accent: #ff4829;
+  --color-ea-ink: #171412;
+  --color-ea-muted: #595450;
+  --color-ea-paper: #efe9df;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ea-page);
+    color: var(--color-ea-ink);
+  }
+
+  body {
+    background-color: var(--color-ea-page);
+    color: var(--color-ea-ink);
+    font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select,
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  input:disabled,
+  textarea:disabled,
+  select:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ea-accent);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

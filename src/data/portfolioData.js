@@ -27,7 +27,7 @@ export const HERO_DATA = {
       'Portofolio pribadi Ahmadi Adnan. Fokus pada pengembangan antarmuka Next.js berbasis JSX, arsitektur statis yang ringan, dan pengalaman baca yang jelas.',
   },
   portrait: {
-    src: '/images/hero.jpg',
+    src: '/images/hero.png',
     alt: 'Potret Ahmadi Adnan',
     width: 600,
     height: 800,

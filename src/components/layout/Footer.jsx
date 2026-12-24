@@ -10,9 +10,6 @@ export function Footer() {
           <p className="text-sm font-bold tracking-[-0.01em] uppercase">
             {SITE_CONFIG.brandName}
           </p>
-          <p className="mt-1 text-xs text-[#595450]">
-            Portofolio statis Next.js (JSX) tanpa database. Siap di-deploy ke Vercel.
-          </p>
         </div>
 
         <nav aria-label="Navigasi footer" className="flex flex-wrap gap-x-5 gap-y-2">

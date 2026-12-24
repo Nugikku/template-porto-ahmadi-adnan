@@ -88,8 +88,8 @@ export const HERO_DATA = {
     ],
   },
   socialLinks: [
-    { label: 'GitHub', href: 'https://github.com' },
-    { label: 'LinkedIn', href: 'https://linkedin.com' },
+    { label: 'GitHub', href: 'https://github.com/adnannn77' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ahmadi-adnan/' },
     { label: 'Email', href: 'mailto:ahmadi.adnan@example.com' },
   ],
 };
